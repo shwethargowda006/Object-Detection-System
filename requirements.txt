@@ -1,0 +1,4 @@
+# NOTE: OpenCV 5.x removed Darknet (YOLO) support, so use a 4.x version.
+opencv-python==4.10.0.84
+numpy>=1.21
+Pillow>=9.0
