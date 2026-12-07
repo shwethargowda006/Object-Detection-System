@@ -34,3 +34,5 @@ python -m src.video_detection sample_data/videos/sample.mp4
 | Slow / laggy video | Normal on CPU (about 8-15 FPS). Reduce `INPUT_SIZE` to (320, 320) in config.py |
 | `No module named tkinter` (Linux) | `sudo apt install python3-tk` |
 | `No module named cv2` | Activate the venv, then `pip install -r requirements.txt`; select that interpreter in VS Code (Ctrl+Shift+P -> Python: Select Interpreter) |
+# Object-Detection-System
+Real-time object detection using Python and YOLO
